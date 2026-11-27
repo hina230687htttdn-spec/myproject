@@ -1,0 +1,213 @@
+/* Tông hồng pastel và xanh mint pastel */
+:root {
+  --nen: #eefaf4;
+  --chu: #3a3340;
+  --hong: #ffdbe7;
+  --hong-dam: #c24a7c;
+  --mint: #c8efdd;
+  --mint-dam: #2a7c60;
+  --vien: #f3c9d9;
+  --be-mat: rgba(255, 255, 255, 0.86);
+  --chu-phu: #6b5d68;
+}
+
+* { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  min-height: 100%;
+  background: linear-gradient(160deg, #e6f8ef 0%, #fff1f6 48%, #e3f6ee 100%) fixed;
+}
+
+body {
+  margin: 0;
+  font-family: "Be Vietnam Pro", "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.7;
+  color: var(--chu);
+  background: transparent;
+}
+
+/* Hoa và cỏ bốn lá */
+body::before {
+  content: "";
+  position: fixed;
+  inset: -6px;
+  z-index: -2;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22640%22 height=%22640%22 viewBox=%220 0 640 640%22%3E%3Cg transform=%22translate(90 100) rotate(10) scale(1.5)%22%3E%3Ccircle cx=%220%22 cy=%22-12%22 r=%229.5%22 fill=%22%23f9b8cf%22 transform=%22rotate(0)%22/%3E%3Ccircle cx=%220%22 cy=%22-12%22 r=%229.5%22 fill=%22%23f9b8cf%22 transform=%22rotate(72)%22/%3E%3Ccircle cx=%220%22 cy=%22-12%22 r=%229.5%22 fill=%22%23f9b8cf%22 transform=%22rotate(144)%22/%3E%3Ccircle cx=%220%22 cy=%22-12%22 r=%229.5%22 fill=%22%23f9b8cf%22 transform=%22rotate(216)%22/%3E%3Ccircle cx=%220%22 cy=%22-12%22 r=%229.5%22 fill=%22%23f9b8cf%22 transform=%22rotate(288)%22/%3E%3Ccircle r=%226%22 fill=%22%23fff3c4%22/%3E%3C/g%3E%3Cg transform=%22translate(440 70) rotate(40) scale(1.0)%22%3E%3Ccircle cx=%220%22 cy=%22-12%22 r=%229.5%22 fill=%22%23fcd5e2%22 transform=%22rotate(0)%22/%3E%3Ccircle cx=%220%22 cy=%22-12%22 r=%229.5%22 fill=%22%23fcd5e2%22 transform=%22rotate(72)%22/%3E%3Ccircle cx=%220%22 cy=%22-12%22 r=%229.5%22 fill=%22%23fcd5e2%22 transform=%22rotate(144)%22/%3E%3Ccircle cx=%220%22 cy=%22-12%22 r=%229.5%22 fill=%22%23fcd5e2%22 transform=%22rotate(216)%22/%3E%3Ccircle cx=%220%22 cy=%22-12%22 r=%229.5%22 fill=%22%23fcd5e2%22 transform=%22rotate(288)%22/%3E%3Ccircle r=%226%22 fill=%22%23fff3c4%22/%3E%3C/g%3E%3Cg transform=%22translate(310 340) rotate(25) scale(1.9)%22%3E%3Ccircle cx=%220%22 cy=%22-12%22 r=%229.5%22 fill=%22%23f9b8cf%22 transform=%22rotate(0)%22/%3E%3Ccircle cx=%220%22 cy=%22-12%22 r=%229.5%22 fill=%22%23f9b8cf%22 transform=%22rotate(72)%22/%3E%3Ccircle cx=%220%22 cy=%22-12%22 r=%229.5%22 fill=%22%23f9b8cf%22 transform=%22rotate(144)%22/%3E%3Ccircle cx=%220%22 cy=%22-12%22 r=%229.5%22 fill=%22%23f9b8cf%22 transform=%22rotate(216)%22/%3E%3Ccircle cx=%220%22 cy=%22-12%22 r=%229.5%22 fill=%22%23f9b8cf%22 transform=%22rotate(288)%22/%3E%3Ccircle r=%226%22 fill=%22%23fff3c4%22/%3E%3C/g%3E%3Cg transform=%22translate(570 450) rotate(5) scale(1.2)%22%3E%3Ccircle cx=%220%22 cy=%22-12%22 r=%229.5%22 fill=%22%23fcd5e2%22 transform=%22rotate(0)%22/%3E%3Ccircle cx=%220%22 cy=%22-12%22 r=%229.5%22 fill=%22%23fcd5e2%22 transform=%22rotate(72)%22/%3E%3Ccircle cx=%220%22 cy=%22-12%22 r=%229.5%22 fill=%22%23fcd5e2%22 transform=%22rotate(144)%22/%3E%3Ccircle cx=%220%22 cy=%22-12%22 r=%229.5%22 fill=%22%23fcd5e2%22 transform=%22rotate(216)%22/%3E%3Ccircle cx=%220%22 cy=%22-12%22 r=%229.5%22 fill=%22%23fcd5e2%22 transform=%22rotate(288)%22/%3E%3Ccircle r=%226%22 fill=%22%23fff3c4%22/%3E%3C/g%3E%3Cg transform=%22translate(70 520) rotate(55) scale(1.1)%22%3E%3Ccircle cx=%220%22 cy=%22-12%22 r=%229.5%22 fill=%22%23fcd5e2%22 transform=%22rotate(0)%22/%3E%3Ccircle cx=%220%22 cy=%22-12%22 r=%229.5%22 fill=%22%23fcd5e2%22 transform=%22rotate(72)%22/%3E%3Ccircle cx=%220%22 cy=%22-12%22 r=%229.5%22 fill=%22%23fcd5e2%22 transform=%22rotate(144)%22/%3E%3Ccircle cx=%220%22 cy=%22-12%22 r=%229.5%22 fill=%22%23fcd5e2%22 transform=%22rotate(216)%22/%3E%3Ccircle cx=%220%22 cy=%22-12%22 r=%229.5%22 fill=%22%23fcd5e2%22 transform=%22rotate(288)%22/%3E%3Ccircle r=%226%22 fill=%22%23fff3c4%22/%3E%3C/g%3E%3Cg transform=%22translate(215 190) rotate(-15) scale(1.2)%22%3E%3Cpath d=%22M0 0 Q5 16 -2 30%22 stroke=%22%238fd1b3%22 stroke-width=%222.6%22 fill=%22none%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M0 0 C-10 -6 -12 -18 -5 -20 C-1 -21 0 -17 0 -15 C0 -17 1 -21 5 -20 C12 -18 10 -6 0 0Z%22 fill=%22%23a8e0c6%22 transform=%22rotate(0)%22/%3E%3Cpath d=%22M0 0 C-10 -6 -12 -18 -5 -20 C-1 -21 0 -17 0 -15 C0 -17 1 -21 5 -20 C12 -18 10 -6 0 0Z%22 fill=%22%23a8e0c6%22 transform=%22rotate(90)%22/%3E%3Cpath d=%22M0 0 C-10 -6 -12 -18 -5 -20 C-1 -21 0 -17 0 -15 C0 -17 1 -21 5 -20 C12 -18 10 -6 0 0Z%22 fill=%22%23a8e0c6%22 transform=%22rotate(180)%22/%3E%3Cpath d=%22M0 0 C-10 -6 -12 -18 -5 -20 C-1 -21 0 -17 0 -15 C0 -17 1 -21 5 -20 C12 -18 10 -6 0 0Z%22 fill=%22%23a8e0c6%22 transform=%22rotate(270)%22/%3E%3C/g%3E%3Cg transform=%22translate(520 255) rotate(20) scale(1.6)%22%3E%3Cpath d=%22M0 0 Q5 16 -2 30%22 stroke=%22%238fd1b3%22 stroke-width=%222.6%22 fill=%22none%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M0 0 C-10 -6 -12 -18 -5 -20 C-1 -21 0 -17 0 -15 C0 -17 1 -21 5 -20 C12 -18 10 -6 0 0Z%22 fill=%22%23c5eedb%22 transform=%22rotate(0)%22/%3E%3Cpath d=%22M0 0 C-10 -6 -12 -18 -5 -20 C-1 -21 0 -17 0 -15 C0 -17 1 -21 5 -20 C12 -18 10 -6 0 0Z%22 fill=%22%23c5eedb%22 transform=%22rotate(90)%22/%3E%3Cpath d=%22M0 0 C-10 -6 -12 -18 -5 -20 C-1 -21 0 -17 0 -15 C0 -17 1 -21 5 -20 C12 -18 10 -6 0 0Z%22 fill=%22%23c5eedb%22 transform=%22rotate(180)%22/%3E%3Cpath d=%22M0 0 C-10 -6 -12 -18 -5 -20 C-1 -21 0 -17 0 -15 C0 -17 1 -21 5 -20 C12 -18 10 -6 0 0Z%22 fill=%22%23c5eedb%22 transform=%22rotate(270)%22/%3E%3C/g%3E%3Cg transform=%22translate(150 390) rotate(35) scale(0.95)%22%3E%3Cpath d=%22M0 0 Q5 16 -2 30%22 stroke=%22%238fd1b3%22 stroke-width=%222.6%22 fill=%22none%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M0 0 C-10 -6 -12 -18 -5 -20 C-1 -21 0 -17 0 -15 C0 -17 1 -21 5 -20 C12 -18 10 -6 0 0Z%22 fill=%22%23a8e0c6%22 transform=%22rotate(0)%22/%3E%3Cpath d=%22M0 0 C-10 -6 -12 -18 -5 -20 C-1 -21 0 -17 0 -15 C0 -17 1 -21 5 -20 C12 -18 10 -6 0 0Z%22 fill=%22%23a8e0c6%22 transform=%22rotate(90)%22/%3E%3Cpath d=%22M0 0 C-10 -6 -12 -18 -5 -20 C-1 -21 0 -17 0 -15 C0 -17 1 -21 5 -20 C12 -18 10 -6 0 0Z%22 fill=%22%23a8e0c6%22 transform=%22rotate(180)%22/%3E%3Cpath d=%22M0 0 C-10 -6 -12 -18 -5 -20 C-1 -21 0 -17 0 -15 C0 -17 1 -21 5 -20 C12 -18 10 -6 0 0Z%22 fill=%22%23a8e0c6%22 transform=%22rotate(270)%22/%3E%3C/g%3E%3Cg transform=%22translate(400 540) rotate(-30) scale(1.3)%22%3E%3Cpath d=%22M0 0 Q5 16 -2 30%22 stroke=%22%238fd1b3%22 stroke-width=%222.6%22 fill=%22none%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M0 0 C-10 -6 -12 -18 -5 -20 C-1 -21 0 -17 0 -15 C0 -17 1 -21 5 -20 C12 -18 10 -6 0 0Z%22 fill=%22%23c5eedb%22 transform=%22rotate(0)%22/%3E%3Cpath d=%22M0 0 C-10 -6 -12 -18 -5 -20 C-1 -21 0 -17 0 -15 C0 -17 1 -21 5 -20 C12 -18 10 -6 0 0Z%22 fill=%22%23c5eedb%22 transform=%22rotate(90)%22/%3E%3Cpath d=%22M0 0 C-10 -6 -12 -18 -5 -20 C-1 -21 0 -17 0 -15 C0 -17 1 -21 5 -20 C12 -18 10 -6 0 0Z%22 fill=%22%23c5eedb%22 transform=%22rotate(180)%22/%3E%3Cpath d=%22M0 0 C-10 -6 -12 -18 -5 -20 C-1 -21 0 -17 0 -15 C0 -17 1 -21 5 -20 C12 -18 10 -6 0 0Z%22 fill=%22%23c5eedb%22 transform=%22rotate(270)%22/%3E%3C/g%3E%3C/svg%3E"), url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22900%22 height=%22900%22 viewBox=%220 0 900 900%22%3E%3Cg transform=%22translate(150 780) rotate(15) scale(1.7)%22%3E%3Ccircle cx=%220%22 cy=%22-12%22 r=%229.5%22 fill=%22%23fcd5e2%22 transform=%22rotate(0)%22/%3E%3Ccircle cx=%220%22 cy=%22-12%22 r=%229.5%22 fill=%22%23fcd5e2%22 transform=%22rotate(72)%22/%3E%3Ccircle cx=%220%22 cy=%22-12%22 r=%229.5%22 fill=%22%23fcd5e2%22 transform=%22rotate(144)%22/%3E%3Ccircle cx=%220%22 cy=%22-12%22 r=%229.5%22 fill=%22%23fcd5e2%22 transform=%22rotate(216)%22/%3E%3Ccircle cx=%220%22 cy=%22-12%22 r=%229.5%22 fill=%22%23fcd5e2%22 transform=%22rotate(288)%22/%3E%3Ccircle r=%226%22 fill=%22%23fff3c4%22/%3E%3C/g%3E%3Cg transform=%22translate(700 180) rotate(60) scale(1.4)%22%3E%3Ccircle cx=%220%22 cy=%22-12%22 r=%229.5%22 fill=%22%23f9b8cf%22 transform=%22rotate(0)%22/%3E%3Ccircle cx=%220%22 cy=%22-12%22 r=%229.5%22 fill=%22%23f9b8cf%22 transform=%22rotate(72)%22/%3E%3Ccircle cx=%220%22 cy=%22-12%22 r=%229.5%22 fill=%22%23f9b8cf%22 transform=%22rotate(144)%22/%3E%3Ccircle cx=%220%22 cy=%22-12%22 r=%229.5%22 fill=%22%23f9b8cf%22 transform=%22rotate(216)%22/%3E%3Ccircle cx=%220%22 cy=%22-12%22 r=%229.5%22 fill=%22%23f9b8cf%22 transform=%22rotate(288)%22/%3E%3Ccircle r=%226%22 fill=%22%23fff3c4%22/%3E%3C/g%3E%3Cg transform=%22translate(420 460) rotate(30) scale(1.0)%22%3E%3Ccircle cx=%220%22 cy=%22-12%22 r=%229.5%22 fill=%22%23f9b8cf%22 transform=%22rotate(0)%22/%3E%3Ccircle cx=%220%22 cy=%22-12%22 r=%229.5%22 fill=%22%23f9b8cf%22 transform=%22rotate(72)%22/%3E%3Ccircle cx=%220%22 cy=%22-12%22 r=%229.5%22 fill=%22%23f9b8cf%22 transform=%22rotate(144)%22/%3E%3Ccircle cx=%220%22 cy=%22-12%22 r=%229.5%22 fill=%22%23f9b8cf%22 transform=%22rotate(216)%22/%3E%3Ccircle cx=%220%22 cy=%22-12%22 r=%229.5%22 fill=%22%23f9b8cf%22 transform=%22rotate(288)%22/%3E%3Ccircle r=%226%22 fill=%22%23fff3c4%22/%3E%3C/g%3E%3Cg transform=%22translate(820 640) rotate(0) scale(1.8)%22%3E%3Ccircle cx=%220%22 cy=%22-12%22 r=%229.5%22 fill=%22%23fcd5e2%22 transform=%22rotate(0)%22/%3E%3Ccircle cx=%220%22 cy=%22-12%22 r=%229.5%22 fill=%22%23fcd5e2%22 transform=%22rotate(72)%22/%3E%3Ccircle cx=%220%22 cy=%22-12%22 r=%229.5%22 fill=%22%23fcd5e2%22 transform=%22rotate(144)%22/%3E%3Ccircle cx=%220%22 cy=%22-12%22 r=%229.5%22 fill=%22%23fcd5e2%22 transform=%22rotate(216)%22/%3E%3Ccircle cx=%220%22 cy=%22-12%22 r=%229.5%22 fill=%22%23fcd5e2%22 transform=%22rotate(288)%22/%3E%3Ccircle r=%226%22 fill=%22%23fff3c4%22/%3E%3C/g%3E%3Cg transform=%22translate(80 260) rotate(25) scale(1.5)%22%3E%3Cpath d=%22M0 0 Q5 16 -2 30%22 stroke=%22%238fd1b3%22 stroke-width=%222.6%22 fill=%22none%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M0 0 C-10 -6 -12 -18 -5 -20 C-1 -21 0 -17 0 -15 C0 -17 1 -21 5 -20 C12 -18 10 -6 0 0Z%22 fill=%22%23c5eedb%22 transform=%22rotate(0)%22/%3E%3Cpath d=%22M0 0 C-10 -6 -12 -18 -5 -20 C-1 -21 0 -17 0 -15 C0 -17 1 -21 5 -20 C12 -18 10 -6 0 0Z%22 fill=%22%23c5eedb%22 transform=%22rotate(90)%22/%3E%3Cpath d=%22M0 0 C-10 -6 -12 -18 -5 -20 C-1 -21 0 -17 0 -15 C0 -17 1 -21 5 -20 C12 -18 10 -6 0 0Z%22 fill=%22%23c5eedb%22 transform=%22rotate(180)%22/%3E%3Cpath d=%22M0 0 C-10 -6 -12 -18 -5 -20 C-1 -21 0 -17 0 -15 C0 -17 1 -21 5 -20 C12 -18 10 -6 0 0Z%22 fill=%22%23c5eedb%22 transform=%22rotate(270)%22/%3E%3C/g%3E%3Cg transform=%22translate(330 120) rotate(-20) scale(1.0)%22%3E%3Cpath d=%22M0 0 Q5 16 -2 30%22 stroke=%22%238fd1b3%22 stroke-width=%222.6%22 fill=%22none%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M0 0 C-10 -6 -12 -18 -5 -20 C-1 -21 0 -17 0 -15 C0 -17 1 -21 5 -20 C12 -18 10 -6 0 0Z%22 fill=%22%23a8e0c6%22 transform=%22rotate(0)%22/%3E%3Cpath d=%22M0 0 C-10 -6 -12 -18 -5 -20 C-1 -21 0 -17 0 -15 C0 -17 1 -21 5 -20 C12 -18 10 -6 0 0Z%22 fill=%22%23a8e0c6%22 transform=%22rotate(90)%22/%3E%3Cpath d=%22M0 0 C-10 -6 -12 -18 -5 -20 C-1 -21 0 -17 0 -15 C0 -17 1 -21 5 -20 C12 -18 10 -6 0 0Z%22 fill=%22%23a8e0c6%22 transform=%22rotate(180)%22/%3E%3Cpath d=%22M0 0 C-10 -6 -12 -18 -5 -20 C-1 -21 0 -17 0 -15 C0 -17 1 -21 5 -20 C12 -18 10 -6 0 0Z%22 fill=%22%23a8e0c6%22 transform=%22rotate(270)%22/%3E%3C/g%3E%3Cg transform=%22translate(610 520) rotate(40) scale(1.2)%22%3E%3Cpath d=%22M0 0 Q5 16 -2 30%22 stroke=%22%238fd1b3%22 stroke-width=%222.6%22 fill=%22none%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M0 0 C-10 -6 -12 -18 -5 -20 C-1 -21 0 -17 0 -15 C0 -17 1 -21 5 -20 C12 -18 10 -6 0 0Z%22 fill=%22%23a8e0c6%22 transform=%22rotate(0)%22/%3E%3Cpath d=%22M0 0 C-10 -6 -12 -18 -5 -20 C-1 -21 0 -17 0 -15 C0 -17 1 -21 5 -20 C12 -18 10 -6 0 0Z%22 fill=%22%23a8e0c6%22 transform=%22rotate(90)%22/%3E%3Cpath d=%22M0 0 C-10 -6 -12 -18 -5 -20 C-1 -21 0 -17 0 -15 C0 -17 1 -21 5 -20 C12 -18 10 -6 0 0Z%22 fill=%22%23a8e0c6%22 transform=%22rotate(180)%22/%3E%3Cpath d=%22M0 0 C-10 -6 -12 -18 -5 -20 C-1 -21 0 -17 0 -15 C0 -17 1 -21 5 -20 C12 -18 10 -6 0 0Z%22 fill=%22%23a8e0c6%22 transform=%22rotate(270)%22/%3E%3C/g%3E%3Cg transform=%22translate(300 700) rotate(-10) scale(1.7)%22%3E%3Cpath d=%22M0 0 Q5 16 -2 30%22 stroke=%22%238fd1b3%22 stroke-width=%222.6%22 fill=%22none%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M0 0 C-10 -6 -12 -18 -5 -20 C-1 -21 0 -17 0 -15 C0 -17 1 -21 5 -20 C12 -18 10 -6 0 0Z%22 fill=%22%23c5eedb%22 transform=%22rotate(0)%22/%3E%3Cpath d=%22M0 0 C-10 -6 -12 -18 -5 -20 C-1 -21 0 -17 0 -15 C0 -17 1 -21 5 -20 C12 -18 10 -6 0 0Z%22 fill=%22%23c5eedb%22 transform=%22rotate(90)%22/%3E%3Cpath d=%22M0 0 C-10 -6 -12 -18 -5 -20 C-1 -21 0 -17 0 -15 C0 -17 1 -21 5 -20 C12 -18 10 -6 0 0Z%22 fill=%22%23c5eedb%22 transform=%22rotate(180)%22/%3E%3Cpath d=%22M0 0 C-10 -6 -12 -18 -5 -20 C-1 -21 0 -17 0 -15 C0 -17 1 -21 5 -20 C12 -18 10 -6 0 0Z%22 fill=%22%23c5eedb%22 transform=%22rotate(270)%22/%3E%3C/g%3E%3Cg transform=%22translate(800 860) rotate(15) scale(1.0)%22%3E%3Cpath d=%22M0 0 Q5 16 -2 30%22 stroke=%22%238fd1b3%22 stroke-width=%222.6%22 fill=%22none%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M0 0 C-10 -6 -12 -18 -5 -20 C-1 -21 0 -17 0 -15 C0 -17 1 -21 5 -20 C12 -18 10 -6 0 0Z%22 fill=%22%23a8e0c6%22 transform=%22rotate(0)%22/%3E%3Cpath d=%22M0 0 C-10 -6 -12 -18 -5 -20 C-1 -21 0 -17 0 -15 C0 -17 1 -21 5 -20 C12 -18 10 -6 0 0Z%22 fill=%22%23a8e0c6%22 transform=%22rotate(90)%22/%3E%3Cpath d=%22M0 0 C-10 -6 -12 -18 -5 -20 C-1 -21 0 -17 0 -15 C0 -17 1 -21 5 -20 C12 -18 10 -6 0 0Z%22 fill=%22%23a8e0c6%22 transform=%22rotate(180)%22/%3E%3Cpath d=%22M0 0 C-10 -6 -12 -18 -5 -20 C-1 -21 0 -17 0 -15 C0 -17 1 -21 5 -20 C12 -18 10 -6 0 0Z%22 fill=%22%23a8e0c6%22 transform=%22rotate(270)%22/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 640px 640px, 900px 900px;
+  background-position: 0 0, 180px 120px;
+  opacity: 0.55;
+  filter: blur(0.6px);
+}
+
+/* Ngôi sao mờ */
+body::after {
+  content: "";
+  position: fixed;
+  inset: -10px;
+  z-index: -1;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22520%22 height=%22520%22 viewBox=%220 0 520 520%22%3E%3Cpath d=%22M0 -14 Q2 -2 14 0 Q2 2 0 14 Q-2 2 -14 0 Q-2 -2 0 -14Z%22 fill=%22%23ffffff%22 transform=%22translate(60 70) rotate(0) scale(1.8)%22/%3E%3Cpolygon points=%220.00,-14.00 3.53,-4.85 13.31,-4.33 5.71,1.85 8.23,11.33 0.00,6.00 -8.23,11.33 -5.71,1.85 -13.31,-4.33 -3.53,-4.85%22 fill=%22%23fff3c4%22 transform=%22translate(250 40) rotate(12) scale(1.1)%22/%3E%3Cpath d=%22M0 -14 Q2 -2 14 0 Q2 2 0 14 Q-2 2 -14 0 Q-2 -2 0 -14Z%22 fill=%22%23ffe3ee%22 transform=%22translate(430 130) rotate(0) scale(1.2)%22/%3E%3Cpolygon points=%220.00,-14.00 3.53,-4.85 13.31,-4.33 5.71,1.85 8.23,11.33 0.00,6.00 -8.23,11.33 -5.71,1.85 -13.31,-4.33 -3.53,-4.85%22 fill=%22%23ffffff%22 transform=%22translate(120 230) rotate(-10) scale(1.5)%22/%3E%3Cpath d=%22M0 -14 Q2 -2 14 0 Q2 2 0 14 Q-2 2 -14 0 Q-2 -2 0 -14Z%22 fill=%22%23fff3c4%22 transform=%22translate(330 300) rotate(0) scale(2.0)%22/%3E%3Cpolygon points=%220.00,-14.00 3.53,-4.85 13.31,-4.33 5.71,1.85 8.23,11.33 0.00,6.00 -8.23,11.33 -5.71,1.85 -13.31,-4.33 -3.53,-4.85%22 fill=%22%23ffe3ee%22 transform=%22translate(470 380) rotate(20) scale(1.0)%22/%3E%3Cpath d=%22M0 -14 Q2 -2 14 0 Q2 2 0 14 Q-2 2 -14 0 Q-2 -2 0 -14Z%22 fill=%22%23e3f8ee%22 transform=%22translate(70 430) rotate(0) scale(1.1)%22/%3E%3Cpolygon points=%220.00,-14.00 3.53,-4.85 13.31,-4.33 5.71,1.85 8.23,11.33 0.00,6.00 -8.23,11.33 -5.71,1.85 -13.31,-4.33 -3.53,-4.85%22 fill=%22%23ffffff%22 transform=%22translate(260 470) rotate(5) scale(1.7)%22/%3E%3Cpath d=%22M0 -14 Q2 -2 14 0 Q2 2 0 14 Q-2 2 -14 0 Q-2 -2 0 -14Z%22 fill=%22%23fff3c4%22 transform=%22translate(420 500) rotate(0) scale(1.4)%22/%3E%3C/svg%3E");
+  background-size: 520px 520px;
+  background-position: 90px 40px;
+  opacity: 0.95;
+  filter: blur(1.6px);
+}
+
+a { color: var(--mint-dam); text-underline-offset: 3px; }
+a:hover { color: var(--hong-dam); }
+a:focus-visible, button:focus-visible {
+  outline: 3px solid var(--hong-dam);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+.khung {
+  width: min(1040px, 100% - 2.5rem);
+  margin-inline: auto;
+}
+
+/* Đầu trang */
+.dau-trang {
+  border-bottom: 1px solid var(--vien);
+  background: rgba(255, 255, 255, 0.65);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+}
+.dau-trang .khung {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 2rem;
+  padding-block: 1.1rem;
+}
+.ten-trang {
+  font-family: "Lora", Georgia, serif;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--hong-dam);
+  text-decoration: none;
+}
+.menu { display: flex; gap: 0.5rem; list-style: none; margin: 0; padding: 0; }
+.menu a {
+  display: block;
+  padding: 0.4rem 0.9rem;
+  border-radius: 999px;
+  color: var(--chu);
+  text-decoration: none;
+  font-weight: 500;
+}
+.menu a:hover { background: var(--mint); color: var(--chu); }
+.menu a[aria-current="page"] { background: var(--hong-dam); color: #fff; }
+
+/* Trang chủ */
+.gioi-thieu {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 3.5rem;
+  align-items: center;
+  padding-block: 4rem 5rem;
+}
+h1, h2 {
+  font-family: "Lora", Georgia, serif;
+  line-height: 1.25;
+  font-weight: 600;
+}
+h1 { font-size: clamp(2rem, 4.6vw, 3.1rem); margin: 0 0 1.25rem; color: #b23f6f; }
+h2 { font-size: 1.6rem; margin: 0 0 0.75rem; color: var(--mint-dam); }
+.mo-dau { max-width: 34rem; margin: 0 0 1.75rem; }
+
+.thong-tin {
+  margin: 0 0 2rem;
+  padding: 1.25rem 1.5rem;
+  background: var(--be-mat);
+  border: 1px solid var(--vien);
+  border-left: 6px solid #7fd3b1;
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(240, 143, 176, 0.14);
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.5rem 1.5rem;
+}
+.thong-tin dt { font-weight: 600; color: var(--mint-dam); }
+.thong-tin dd { margin: 0; overflow-wrap: anywhere; }
+
+.nut {
+  display: inline-block;
+  padding: 0.7rem 1.4rem;
+  background: var(--hong-dam);
+  color: #fff;
+  border: 2px solid var(--hong-dam);
+  border-radius: 999px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.nut:hover { background: var(--mint-dam); border-color: var(--mint-dam); color: #fff; }
+.nut.phu { background: rgba(255, 255, 255, 0.7); color: var(--mint-dam); border-color: var(--mint-dam); margin-left: 0.5rem; }
+.nut.phu:hover { background: var(--mint-dam); color: #fff; }
+
+/* Khung ảnh */
+.khung-anh { margin: 0; justify-self: center; width: min(100%, 340px); }
+.anh-vom {
+  border: 8px solid #f7b0c9;
+  border-radius: 999px 999px 18px 18px;
+  overflow: hidden;
+  aspect-ratio: 3 / 4;
+  background: var(--mint);
+  box-shadow: 14px 14px 0 #bfeedb;
+}
+.anh-vom img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 28%;
+}
+.khung-anh figcaption {
+  margin-top: 1.5rem;
+  font-size: 0.95rem;
+  color: var(--chu-phu);
+  text-align: center;
+}
+
+/* Trang trong */
+.noi-dung { padding-block: 3.5rem 5rem; max-width: 46rem; }
+.noi-dung > p { margin: 0 0 1.5rem; }
+.muc { margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px dashed #f0b5cb; }
+.muc ul { padding-left: 1.25rem; margin: 0; }
+.muc li { margin-bottom: 0.5rem; }
+
+.the-lien-he { display: grid; gap: 1rem; margin-top: 2rem; }
+.the-lien-he a {
+  display: block;
+  padding: 1.25rem 1.5rem;
+  background: var(--be-mat);
+  border: 1px solid var(--vien);
+  border-radius: 14px;
+  color: var(--chu);
+  text-decoration: none;
+  box-shadow: 0 8px 24px rgba(127, 211, 177, 0.18);
+}
+.the-lien-he a:hover { border-color: var(--mint-dam); }
+.the-lien-he strong { display: block; color: var(--hong-dam); }
+.the-lien-he span { font-size: 1.15rem; color: var(--mint-dam); overflow-wrap: anywhere; }
+
+/* Chân trang */
+.chan-trang {
+  border-top: 1px solid var(--vien);
+  padding-block: 1.5rem;
+  font-size: 0.95rem;
+  color: var(--chu-phu);
+  background: rgba(255, 255, 255, 0.55);
+}
+
+@media (max-width: 760px) {
+  .gioi-thieu { grid-template-columns: 1fr; gap: 2.5rem; padding-block: 2.5rem 3.5rem; }
+  .khung-anh { order: -1; width: min(100%, 280px); }
+  .nut.phu { margin: 0.75rem 0 0; }
+  body::before { background-size: 460px 460px, 640px 640px; }
+  body::after { background-size: 380px 380px; }
+}
